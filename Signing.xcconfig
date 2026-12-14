@@ -1,0 +1,5 @@
+// Copy both settings into Signing.local.xcconfig and supply your own values.
+// Direct/setup.sh reads the base identifier from that file before creating keys.
+PUREGRID_BUNDLE_ID = org.example.PureGrid
+DEVELOPMENT_TEAM =
+#include? "Signing.local.xcconfig"

@@ -1,0 +1,122 @@
+{
+  "fill" : "automatic",
+  "groups" : [
+    {
+      "blur-material" : null,
+      "layers" : [
+        {
+          "fill" : {
+            "automatic-gradient" : "display-p3:0.95900,0.74362,0.39548,1.00000"
+          },
+          "image-name" : "App Icon CollageMaker_1.4.svg",
+          "name" : "App Icon CollageMaker_1.4",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:0.39872,0.27865,0.23519,1.00000"
+          },
+          "image-name" : "App Icon CollageMaker_1.3 3.svg",
+          "name" : "App Icon CollageMaker_1.3",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "display-p3:0.92940,0.42322,0.35217,1.00000"
+          },
+          "image-name" : "App Icon CollageMaker_1.2.svg",
+          "name" : "App Icon CollageMaker_1.2",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "display-p3:0.97021,0.82796,0.40973,1.00000"
+          },
+          "image-name" : "App Icon CollageMaker_1.1.svg",
+          "name" : "App Icon CollageMaker_1.1",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "hidden" : true,
+          "image-name" : "App Icon CollageMaker_1 2.svg",
+          "name" : "App Icon CollageMaker_1 2",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "blur-material" : null,
+      "layers" : [
+        {
+          "fill" : {
+            "automatic-gradient" : "display-p3:0.96565,0.86664,0.77357,1.00000"
+          },
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "App Icon CollageMaker_2 2.svg",
+          "name" : "App Icon CollageMaker_2 2",
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

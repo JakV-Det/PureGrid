@@ -1,0 +1,27 @@
+# macOS and local Xcode state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+
+# Local signing material, credentials and project exports
+*.key
+*.p8
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.keychain-db
+.env
+.env.*
+*.dmg
+*.collage
+Direct/.setup.*/
+
+/Signing.local.xcconfig
